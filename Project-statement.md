@@ -2,7 +2,6 @@
 
 #### Facultad de Ingeniería
 
-# PRÁCTICA 1
 
 <img src="https://firebasestorage.googleapis.com/v0/b/serpientes-y-escaleras-81974.appspot.com/o/Usac_logo.png?alt=media&token=947be51b-d9b9-45ae-8368-7fe8841983ed" alt="drawing" width="200"/>
 
