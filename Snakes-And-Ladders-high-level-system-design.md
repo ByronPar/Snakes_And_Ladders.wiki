@@ -24,15 +24,15 @@
 
 
 
-### Glossary    [->](#Index)    
-## Definition of the solution    [->](#Index)
-### Goal/Objectives    [->](#Index)
+### Glossary    [↑](#Index)    
+## Definition of the solution
+### Goal/Objectives    [↑](#Index)
 ### Scope of the project    [->](#Index)
 ### Initial system requirements    [->](#Index)
-### Functional requirements    [->](#Index)
-### System attributes   [->](#Index)
+#### Functional requirements    [->](#Index)
+#### System attributes   [->](#Index)
 ### Relational entity model    [->](#Index)
-### Use Cases    [->](#Index)
+## Use Cases 
 ### Use case diagram    [->](#Index)
 ### High level use cases    [->](#Index)
 ### Extended use cases    [->](#Index)
