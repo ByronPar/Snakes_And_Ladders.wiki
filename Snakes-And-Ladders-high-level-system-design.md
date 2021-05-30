@@ -3,7 +3,7 @@
 - [Definitions and acronyms](#glossary----)
 - [Definition of the solution](#definition-of-the-solution)
     - [Goal/Objectives](#goalobjectives----)
-    - [Scope of the project](#scope-of-the-project-----)
+    - [Scope of the project](#scope-of-the-project----)
     - [Initial system requirements](#initial-system-requirements-----)
         - [Functional requirements](#functional-requirements-----)
         - [System attributes](#system-attributes---)
