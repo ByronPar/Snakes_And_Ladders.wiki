@@ -21,5 +21,7 @@
 - [Database  script](#script)
 - [System mockups](#mockups)
 - [Planning used](#planificacion)
-- [->](#Index)
+
+
+[->](#Index)
 ### Glossary                                               
