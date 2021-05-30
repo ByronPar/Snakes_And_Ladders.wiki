@@ -22,4 +22,5 @@
 - [System mockups](#mockups)
 - [Planning used](#planificacion)
 
-### Glossary                                               back(#Content index)
+[->](#Content index)
+### Glossary                                               
