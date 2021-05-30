@@ -25,7 +25,7 @@
 
 
 ### Glossary    [->](#Index)    
-### Definition of the solution    [->](#Index)
+## Definition of the solution    [->](#Index)
 ### Goal/Objectives    [->](#Index)
 ### Scope of the project    [->](#Index)
 ### Initial system requirements    [->](#Index)
