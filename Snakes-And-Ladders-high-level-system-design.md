@@ -5,8 +5,8 @@
     - [Goal/Objectives](#objectives)
     - [Scope of the project](#alcance)
     - [Initial system requirements](#iniciales)
-    - [Functional requirements](#funcionales)
-- [System attributes](#atributos)
+        - [Functional requirements](#funcionales)
+        - [System attributes](#atributos)
 - [Relational entity model](#ER)
 - [Use Cases](#casoU)
     - [Use case diagram](#casoUso)
@@ -21,3 +21,5 @@
 - [Database  script](#script)
 - [System mockups](#mockups)
 - [Planning used](#planificacion)
+
+### glosary
