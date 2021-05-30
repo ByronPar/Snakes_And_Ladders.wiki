@@ -6,7 +6,7 @@
     - [Scope of the project](#scope-of-the-project-----)
     - [Initial system requirements](#initial-system-requirements-----)
         - [Functional requirements](#functional-requirements-----)
-        - [System attributes](#system-attributes----)
+        - [System attributes](#system-attributes---)
 - [Relational entity model](#relational-entity-model-----)
 - [Use Cases](#use-cases)
     - [Use case diagram](#use-case-diagram-----)
