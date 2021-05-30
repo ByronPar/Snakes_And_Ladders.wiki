@@ -1,6 +1,6 @@
 # Snakes And Ladders high level system desig
 ### Index
-- [Definitions and acronyms](#Glossary[->](#Index))
+- [Definitions and acronyms](#Glossary)
 - [Definition of the solution](#definicion)
     - [Goal/Objectives](#objectives)
     - [Scope of the project](#alcance)
@@ -24,4 +24,4 @@
 
 
 
-### Glossary[->](#Index)            
+### Glossary    [->](#Index)            
