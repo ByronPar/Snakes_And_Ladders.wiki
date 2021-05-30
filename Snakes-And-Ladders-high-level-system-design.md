@@ -23,5 +23,5 @@
 - [Planning used](#planificacion)
 
 
-[->](#Index)
-### Glossary                                               
+
+### Glossary                                   [->](#Index)            
