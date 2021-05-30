@@ -1,5 +1,5 @@
 # Snakes And Ladders high level system desig
-### Content index
+### Index
 - [Definitions and acronyms](#Glossary)
 - [Definition of the solution](#definicion)
     - [Goal/Objectives](#objectives)
@@ -21,5 +21,5 @@
 - [Database  script](#script)
 - [System mockups](#mockups)
 - [Planning used](#planificacion)
-- [->](#Content index)
+- [->](#Index)
 ### Glossary                                               
