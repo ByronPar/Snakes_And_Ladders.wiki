@@ -54,19 +54,43 @@
 
 ## Initial system requirements [↑](#Index)
 
+<br>
+
 ### Functional requirements [↑](#Index)
 
-| Id   | Name              | Description | Priority |
-| ---- | ----------------- | ----------- | -------- |
-| REF1 | User Registration | ----------- | High     |
-| REF2 | Game Loading      | ----------- | High     |
-| REF3 | Save Games        | ----------- | High     |
-| REF4 | Random Number     | ----------- | High     |
-| REF5 | Selected Number   | ----------- | High     |
+<br>
+
+| Id   | Name              | Description                                                                                                                                         | Priority |
+| ---- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| REF1 | User Registration | You will have the module to request personal data for the creation of a new player, who will be able to access all the functionalities of the game. | High     |
+| REF2 | Game Loading      | Part of the platform that will have the possibility to load the positions of the snakes and ladders by means of coordinates.                        | High     |
+| REF3 | Save Games        | The platform will save all the games created.                                                                                                       | High     |
+| REF4 | Random Number     | A random number will be generated between 1 and 12. Which will print on the screen.                                                                 | High     |
+| REF5 | Selected Number   | The user will select the number that he wishes to advance in boxes, this must be within a range of 1 - 12.                                          | High     |
+
+<br>
 
 ### System attributes [↑](#Index)
 
+<br>
+
+| No  | Attribute        | Development                                                                                                                                                                                                                                                                                                                     |
+| --- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Safety           | When a user tries to use the system, they must enter their name, the system must verify that they are a new or registered user. If necessary, the user will be registered in the application's database.                                                                                                                        |
+| 2   | Compatibility    | The user interface will be implemented for web browsers using MEAN technology.                                                                                                                                                                                                                                                  |
+| 3   | Intuitive        | The user interface should be intuitive for ease of use by end users.                                                                                                                                                                                                                                                            |
+| 4   | Process Response | All the functionality of the system and transactions are based on an object paradigm, therefore, it makes the response of the processes to be carried out efficient.                                                                                                                                                            |
+| 5   | Availability     | The system will only be unavailable when the server where it is hosted has problems and when you want to maintain the system.                                                                                                                                                                                                   |
+| 6   | Maintainability  | Both the approach to the solution to the problem, as well as the development of the program itself, will be created, leaving precise instructions in each process carried out, this was planned for the future and the developers who must give the system adequate maintenance, this makes it easy to understand the solution. |
+
+<br>
+
 ### Relational entity model [↑](#Index)
+
+<br>
+<img src="https://firebasestorage.googleapis.com/v0/b/serpientes-y-escaleras-81974.appspot.com/o/ENTIDAD%20RELACION.png?alt=media&token=91819281-a687-4080-9e35-700d4477c223" alt="drawing" width="550"/>
+
+> Img 1. Relatinal entity model
 
 ## Use Cases
 
@@ -88,8 +112,40 @@
 
 ### Deployment diagram that includes components [↑](#Index)
 
+<br>
+
+<img src="https://firebasestorage.googleapis.com/v0/b/serpientes-y-escaleras-81974.appspot.com/o/arquitectura.png?alt=media&token=c2a8aefd-b57a-4553-a61d-2b77382f2316" alt="drawing" width="550"/>
+
+> Img 5. System architecture
+
+<br/>
+
 ### Database script [↑](#Index)
+
+<br/>
+
+```
+DELETE FROM jugador_tablero;
+DELETE FROM tablero;
+DELETE FROM jugador;
+DELETE FROM posicion;
+DELETE FROM tipo;
+
+
+Alter TABLE jugador_tablero auto_increment = 0;
+Alter TABLE tablero auto_increment = 0;
+Alter TABLE jugador auto_increment = 0;
+Alter TABLE posicion auto_increment = 0;
+Alter TABLE tipo auto_increment = 0;
+
+```
+
+<br/>
 
 ### System mockups [↑](#Index)
 
+<br/>
+
 ### Planning used [↑](#Index)
+
+<br/>
